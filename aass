@@ -1,2 +1,2 @@
 lp_key = "807ab7f753201dbfa3d3ef61"
-loadstring(game:HttpGet("https://luaprot.net/api/v3/loaders/get/3766998948348478276"))()
+loadstring(game:HttpGet("https://luaprot.net/api/v3/loaders/get/37669389843848478276"))()
